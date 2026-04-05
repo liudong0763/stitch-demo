@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #0059B5;
+  --color-primary-container: #0071E3;
+  --color-primary-fixed: #D7E2FF;
+  --color-on-primary: #FFFFFF;
+  --color-on-primary-fixed: #001B3F;
+  
+  --color-surface: #FCF8FB;
+  --color-surface-container: #F0EDEF;
+  --color-surface-container-low: #F6F3F5;
+  --color-surface-container-high: #EAE7EA;
+  --color-surface-container-highest: #E4E2E4;
+  --color-surface-container-lowest: #FFFFFF;
+  
+  --color-on-surface: #1B1B1D;
+  --color-on-surface-variant: #414753;
+  
+  --color-outline: #717785;
+  --color-outline-variant: #C1C6D6;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+.glass-nav {
+  @apply bg-surface/80 backdrop-blur-xl;
+}
+
+.tonal-transition {
+  @apply transition-colors duration-500;
+}
+
